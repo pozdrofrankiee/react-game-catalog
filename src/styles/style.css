@@ -1,6 +1,60 @@
-.app-title {
-  margin: 24px 0;
-  text-align: center;
+body {
+  background: #14161c;
+  color: #f7f8fb;
+  font-family: Arial, sans-serif;
+  color-scheme: dark;
 }
 
-/* TODO: dodać style pozostałych klas (lista w README.md) */
+.container { max-width: 1280px; padding-inline: 20px; }
+.app-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 30px 0 22px;
+  border-left: 5px solid #679eff;
+  padding-left: 12px;
+}
+
+button { background: none; border: none; color: inherit; padding: 0; }
+
+.search-bar { position: relative; width: 46%; margin-right: auto; }
+.search-bar svg { position: absolute; top: 14px; left: 17px; color: #99aecb; pointer-events: none; }
+.search-input, .search-input:focus {
+  background: #212530;
+  border: 1px solid #383f50;
+  border-radius: 24px;
+  height: 48px;
+  padding: 0 18px 0 48px;
+  color: white;
+}
+.search-input::placeholder { color: #abb3c4; }
+.search-input:focus { border-color: #679eff; box-shadow: 0 0 0 3px #679eff24; }
+
+.list-title { display: flex; align-items: center; gap: 10px; font-size: 21px; margin: 28px 0 16px; }
+.list-title span { font-size: 14px; background: #2a303f; color: #bed6ff; padding: 4px 9px; border-radius: 14px; }
+.game-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+
+.game-card {
+  position: relative;
+  background: #21242d;
+  border: 1px solid #313541;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color .2s, transform .2s;
+}
+.game-card:hover { border-color: #679eff; transform: translateY(-3px); }
+.details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  height: 100%;
+  padding-bottom: 14px;
+}
+.details:focus-visible { outline: 2px solid #8dbcff; outline-offset: -3px; }
+.game-card-image { width: 100%; aspect-ratio: 2/3; object-fit: cover; }
+.details span { margin-inline: 13px; overflow-wrap: anywhere; }
+.game-card-genre { color: #a7b3c9; font-size: 13px; margin-top: 12px; }
+.game-card-title { font-weight: bold; line-height: 1.25; margin-top: 5px; }
+.details .game-card-description { font-size: 14px; line-height: 1.45; color: #c2c7d2; margin-block: 8px 14px; }
+.game-card-price { color: #94c1ff; font-weight: bold; margin-top: auto; }
+
