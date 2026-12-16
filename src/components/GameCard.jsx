@@ -1,13 +1,18 @@
-function GameCard({ game }) {
-  // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
+export function priceText(game) {
+  return game.price.toFixed(2).replace(".", ",") + " zł";
+}
 
+function GameCard({ game, onSelect }) {
   return (
-    <div className="card game-card">
-      <div className="card-body">
-        <h5 className="card-title game-card-title">{game.title}</h5>
-        <button className="btn btn-primary">Szczegóły</button>
-      </div>
-    </div>
+    <article className="game-card">
+      <button className="details" onClick={() => onSelect(game)}>
+        <img className="game-card-image" src={game.image} alt="" />
+        <span className="game-card-genre">{game.genre} · {game.year}</span>
+        <span className="game-card-title">{game.title}</span>
+        <span className="game-card-description">{game.description}</span>
+        <span className="game-card-price">{priceText(game)}</span>
+      </button>
+    </article>
   );
 }
 
