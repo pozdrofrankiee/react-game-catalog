@@ -1,0 +1,35 @@
+Okładki: Steam, materiały promocyjne wydawców poszczególnych gier.
+placeholder.svg: grafika zastępcza z projektu startowego.
+Ceny przykładowe, nie aktualne oferty.
+
+The Witcher 3: Wild Hunt: https://store.steampowered.com/app/292030/
+Portal 2: https://store.steampowered.com/app/620/
+Grand Theft Auto VI: https://www.rockstargames.com/VI
+Grafika GTA VI: https://i.computer-bild.de/imgs/1/5/6/2/0/3/0/7/Offizielles--GTA-6--Cover-3567-2048x1152-a456f366e6de8974.jpg?impolicy=full_content
+Cena GTA VI (PS5 Standard): https://www.playstation.com/pl-pl/games/grand-theft-auto-vi/
+Minecraft: https://store-images.s-microsoft.com/image/apps.58378.13850085746326678.826cc014-d610-46af-bdb3-c5c96be4d22c.64287a91-c69e-4723-bb61-03fecd348c2a?q=90&w=480&h=270
+Cyberpunk 2077: https://store.steampowered.com/app/1091500/
+Red Dead Redemption 2: https://store.steampowered.com/app/1174180/
+Forza Horizon 5: https://store.steampowered.com/app/1551360/
+Hades: https://store.steampowered.com/app/1145360/
+Stardew Valley: https://store.steampowered.com/app/413150/
+Elden Ring: https://store.steampowered.com/app/1245620/
+Terraria: https://store.steampowered.com/app/105600/
+Hollow Knight: https://store.steampowered.com/app/367520/
+
+Okładki i banery
+Minecraft https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871?q=90&w=600&h=900
+terraria https://cdn.cloudflare.steamstatic.com/steam/apps/105600/library_600x900.jpg
+hollow-knight https://cdn.cloudflare.steamstatic.com/steam/apps/367520/library_600x900.jpg
+hades https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/library_600x900.jpg
+portal2 https://cdn.cloudflare.steamstatic.com/steam/apps/620/library_600x900.jpg
+elden-ring https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg
+rdr2 https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900.jpg
+cyberpunk https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg
+witcher3 https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_600x900.jpg
+forza5 https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/library_600x900.jpg
+stardew https://cdn.cloudflare.steamstatic.com/steam/apps/413150/library_600x900.jpg
+rdr2 https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg
+cyberpunk https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_hero.jpg
+witcher3 https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg
+forza5 https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/library_hero.jpg
